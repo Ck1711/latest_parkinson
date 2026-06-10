@@ -1,0 +1,8 @@
+source_name,healthy_count,parkinson_count,total_count,exact_duplicate_files,exact_duplicate_groups,cross_class_exact_duplicates,near_duplicate_pairs,near_duplicate_cross_class_pairs,shared_filename_conflicts,class_exclusive,notes
+Healthy_Numeric_PNG,1632,0,1632,0,0,0,184,0,0,healthy_only,single-class source; 184 near-duplicate pairs
+IMG_20251129_phone_JPG,83,71,154,0,0,0,0,0,0,mixed,
+Parkinson_Numeric_PNG,0,1632,1632,0,0,0,14,0,0,parkinson_only,single-class source; 14 near-duplicate pairs
+V02HE_JPG,1,0,1,0,0,0,0,0,0,healthy_only,single-class source
+circA-P_JPG,35,31,66,0,0,0,0,0,27,mixed,27 filenames used in both class folders
+mea_scan_JPG,140,100,240,0,0,0,201,83,0,mixed,201 near-duplicate pairs; 83 cross-class near-duplicate pairs
+sp_scan_JPG,140,104,244,0,0,0,43,11,0,mixed,43 near-duplicate pairs; 11 cross-class near-duplicate pairs

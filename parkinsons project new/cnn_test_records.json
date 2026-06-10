@@ -1,0 +1,2982 @@
+[
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson834.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125611.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy787.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy412.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124408.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1249.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy365.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea2-P27.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_130343.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1351.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1450.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy559.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H3.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H19.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1526.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy989.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1180.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\V02HE01.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson283.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy596.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson492.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy557.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1482.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp2-H19.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson820.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson325.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson886.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1111.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1191.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H38.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson712.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy598.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp1-H18.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1348.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy283.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy228.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1278.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1188.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1162.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson26.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1621.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy621.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy127.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson99.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy281.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy540.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson182.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson168.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H33.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy960.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy631.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson709.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1155.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea2-P12.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1423.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1396.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy660.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson506.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy44.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P31.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1193.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1304.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1507.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson747.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson173.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H33.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1356.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1501.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy804.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1241.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson530.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125840.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp3-H34.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson772.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy247.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1360.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy5.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H16.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea3-H5.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy659.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1482.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson36.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1494.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy563.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson409.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1065.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson635.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy825.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy203.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson375.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_130153.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H12.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson967.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1354.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson851.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy592.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson841.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P28.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson153.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy724.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson486.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1418.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1464.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1382.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy956.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson238.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy760.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\circA-P17.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1049.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1208.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson366.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson150.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy842.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1330.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1467.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1445.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1309.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_144247.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson570.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy612.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1182.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1104.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy394.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson2.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson642.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1225.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H1.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy493.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy422.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1456.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H34.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1018.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp3-H9.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy130.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1319.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1062.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1632.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson274.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy125.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P13.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1082.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson165.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1082.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson216.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp1-P1.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124438.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson849.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson531.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1582.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1313.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1016.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy515.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1374.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P8.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_091144.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy411.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson588.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson725.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1050.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea2-P22.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson698.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124111.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson458.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy495.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson14.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1469.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson964.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1060.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124127.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1563.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H4.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1074.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson679.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1311.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1472.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson341.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1491.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1029.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1204.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson874.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson53.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H11.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson74.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124723.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\circA-P27.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp2-P32.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1591.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125031.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy11.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1574.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy136.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson796.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1013.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_130010.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy124.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp2-P29.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson864.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp1-H29.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson154.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy544.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1293.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P38.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy104.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp3-H29.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy880.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy71.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H26.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson552.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1200.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson752.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp2-H22.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1192.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy97.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson230.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson328.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy114.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy576.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1244.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124255.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1125.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea1-P32.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson762.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy492.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1105.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1201.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson920.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy829.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson372.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson146.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson394.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson868.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1628.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1568.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1294.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1282.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson826.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P9.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H35.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1252.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson624.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1350.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp4-P8.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea2-H3.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1614.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy964.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy391.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy15.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1142.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1564.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy196.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1460.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1561.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp1-P13.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P23.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1173.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson339.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1393.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1405.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson751.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson794.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson170.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea3-P21.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy871.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp3-H21.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1214.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy269.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy843.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1420.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1046.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1415.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson10.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy757.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson865.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy336.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1630.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson716.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy407.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P23.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp3-P9.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1599.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1463.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H16.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson398.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy798.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson377.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy219.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson583.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy910.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson711.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1424.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1529.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson961.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125350.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H28.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy447.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy647.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1589.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1153.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea3-H12.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125710.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1532.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson935.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1132.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy790.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy476.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea3-H24.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1077.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea3-P3.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea2-P30.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125009.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125944.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1434.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1408.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson970.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1166.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1262.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1170.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy91.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy103.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson650.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson62.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H7.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1458.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson80.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1196.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy766.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1359.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1411.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1017.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P20.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1108.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1341.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson290.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson204.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H14.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1080.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy465.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1137.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp4-P9.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy39.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125520.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson240.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson544.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1515.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy906.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1102.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea3-P10.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy853.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson909.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea3-H13.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1205.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson987.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1161.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy789.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy186.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1501.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson861.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy961.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H17.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1316.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1010.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson345.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea2-H30.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson19.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson263.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson175.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1500.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1299.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson478.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy882.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson765.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson702.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy168.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson971.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy951.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy452.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson61.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1575.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1034.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy670.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy337.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy801.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1345.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson645.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson483.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\circA-P6.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1459.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp3-H30.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1479.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy303.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea4-H31.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1107.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1368.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson45.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1238.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy507.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1038.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125315.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy358.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P16.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy552.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy698.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson947.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp2-H21.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy595.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson812.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy177.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1112.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy241.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy744.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_145046.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy58.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson753.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1271.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1613.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson421.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson443.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1396.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1177.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy24.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson651.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson810.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson499.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_144744.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\circA-P18.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy823.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson171.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1281.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1375.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson547.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp3-P12.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1531.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson976.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson931.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy864.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson683.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy183.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy866.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1505.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy878.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson456.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson41.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp3-P20.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1254.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy386.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1205.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1240.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson537.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1307.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy230.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy67.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy296.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson101.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson773.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson462.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy10.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy627.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson359.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson579.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1487.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1438.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea3-H30.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1259.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson202.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1457.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp3-P6.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1196.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy319.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson337.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp1-H37.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy250.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy318.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1367.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy820.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson198.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1229.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy651.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy860.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1347.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson903.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1625.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_090348.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1601.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy695.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H30.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson373.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1081.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1148.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp4-P19.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_144539.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1531.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson370.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson785.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P32.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1511.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy403.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1016.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1127.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson214.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea2-H28.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy483.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\IMG_20251129_091235.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson991.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1597.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy949.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\circA-P1.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1375.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1073.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson179.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H26.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_125504.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1465.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1569.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1608.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson445.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy678.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson494.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy661.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson527.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy623.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy49.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy443.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy692.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1338.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P21.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy442.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson347.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson69.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1141.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson493.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson17.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp2-H29.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson529.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1581.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1301.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson138.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1284.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea4-P3.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy486.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\circA-P2.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1213.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea2-H2.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\sp2-P23.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1468.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1467.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson639.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy551.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson913.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy286.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1234.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy335.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp1-H9.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson440.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy867.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1021.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy324.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1091.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy216.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1615.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy904.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1215.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson127.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson776.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\IMG_20251129_124603.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson697.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson105.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\sp4-H5.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\mea1-H9.jpg",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1457.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson350.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1115.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy655.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1392.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson437.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy68.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1493.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson638.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1008.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson688.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1133.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy1176.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy494.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\circA-P10.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson657.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson623.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy705.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea3-P17.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\mea2-P23.jpg",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy464.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy158.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson222.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy80.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\healthy\\Healthy979.png",
+    "label": 0,
+    "class": "healthy"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson1234.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson956.png",
+    "label": 1,
+    "class": "parkinson"
+  },
+  {
+    "path": "dataset\\spiral\\all\\parkinson\\Parkinson94.png",
+    "label": 1,
+    "class": "parkinson"
+  }
+]

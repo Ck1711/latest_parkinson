@@ -1,0 +1,3458 @@
+[
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1314.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy827.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy387.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy63.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1511.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1560.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1189.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy914.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1000.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy737.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy752.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy537.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy368.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy636.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy195.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy272.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1309.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy158.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy238.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1129.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy448.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy99.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy719.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1438.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1504.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy532.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy974.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1524.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1096.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1362.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy512.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy803.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy415.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy4.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy60.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy162.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy854.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy777.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy859.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy892.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy149.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy940.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1142.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1549.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy733.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy890.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy256.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1050.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1414.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy36.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1233.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1357.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy849.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy117.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy217.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1503.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1516.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1411.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy447.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1144.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy805.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1572.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy645.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1451.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy450.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1250.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy823.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy49.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1088.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy977.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy694.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy311.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy3.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1159.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy735.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1328.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy166.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1074.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy787.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy97.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1501.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy989.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy33.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1321.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy531.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1469.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy222.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1393.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy596.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy518.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy674.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1179.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy123.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy489.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy254.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1264.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy200.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy138.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1104.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy959.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1192.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy826.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1047.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy786.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy881.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy811.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy140.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy232.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy68.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1336.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy540.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1123.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1573.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1356.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy396.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1287.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy122.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy472.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1170.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1236.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy861.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1417.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy981.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1624.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1291.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1431.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy91.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy367.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy394.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1216.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy255.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1536.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy231.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy418.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1462.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1533.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy695.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy544.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1371.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy545.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy879.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy353.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1435.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy876.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1398.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1188.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy48.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy374.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy730.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1343.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy680.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy716.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy467.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy39.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy473.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1318.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy734.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy813.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy282.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy363.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy151.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1412.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy168.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1015.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy598.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1012.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy51.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1276.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy709.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1064.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy519.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1045.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy438.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy755.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy19.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy706.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy327.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy776.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy263.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1515.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1409.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy9.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1418.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1591.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy739.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy586.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy476.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1222.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy277.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy23.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy714.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy690.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1202.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1220.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy780.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy871.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy657.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy897.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1151.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1263.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy471.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy640.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy204.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1079.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1594.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy585.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy628.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy933.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy572.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1470.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1097.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy511.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1443.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy297.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1446.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy610.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy280.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy248.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1466.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1539.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy966.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1542.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy264.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1320.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy835.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy661.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy55.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy718.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy31.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy713.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1161.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1527.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1108.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy383.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1350.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1147.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1402.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy880.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy284.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy64.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy136.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy1132.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy334.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/Healthy967.png",
+    "label": 0,
+    "class": "healthy",
+    "source": "Healthy_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_130056.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_130247.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_125700.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_124635.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_125504.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_125031.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_125350.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_124111.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_124209.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_125242.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_130232.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/IMG_20251129_125743.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_144707.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_090848.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_145227.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_090641.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_090746.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_145113.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_144933.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_144119.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_091605.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/IMG_20251129_091301.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "IMG_20251129_phone_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1224.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson291.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1164.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1123.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson109.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson708.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1227.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson42.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson32.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1540.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson575.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson753.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson70.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1011.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson439.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson958.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1541.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1575.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson475.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson457.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson635.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson667.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson341.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson409.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson882.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson686.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson820.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson961.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson747.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1265.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson967.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson871.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson269.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1146.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson152.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson644.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1426.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson483.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson497.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson369.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson403.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson656.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson874.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1625.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1283.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson161.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1049.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1528.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1591.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson261.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson547.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson348.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1453.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson868.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson484.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1419.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson4.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson935.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson297.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson741.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson100.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson612.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson978.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson39.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson317.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson639.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson883.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson619.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1358.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson34.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1448.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson183.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson198.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1107.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson268.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson802.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1428.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson5.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson576.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson811.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson241.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson45.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson298.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson419.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson943.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1331.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson615.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson264.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson38.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1214.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1546.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson462.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson174.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson98.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1503.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson605.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1346.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson774.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson896.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson650.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson638.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson965.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson583.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson301.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1135.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson398.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson320.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1416.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson54.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson23.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1356.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1111.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson621.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson733.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson380.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson151.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1408.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson554.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1269.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson877.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson240.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson3.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson445.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson378.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson962.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson694.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1230.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson713.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1487.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson618.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson856.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson544.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson68.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1505.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson740.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson715.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson354.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson947.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson513.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson627.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson307.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson969.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson763.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson699.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1508.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1510.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1054.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson94.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson852.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson922.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1150.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson847.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson749.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1268.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1090.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson212.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson352.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1300.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson919.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson636.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1199.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1585.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson435.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson819.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson149.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson259.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1232.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1620.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1599.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1189.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1122.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1397.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson678.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson359.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson884.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1537.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1629.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1143.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson515.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson482.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson255.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson912.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson184.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson200.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1485.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson876.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1285.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson608.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson207.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson668.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1587.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson996.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1524.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson680.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson185.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson124.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1032.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson7.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1119.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1590.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1631.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson669.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson444.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson9.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1126.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1601.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson832.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson469.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson528.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson367.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson99.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson860.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson192.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1326.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1076.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson118.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson256.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson300.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson835.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1572.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1618.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1277.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson204.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1383.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson334.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson824.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1452.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1490.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson603.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1058.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson875.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson591.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson761.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1365.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson698.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson858.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson782.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1512.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1612.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson1137.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson158.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson62.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson203.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/Parkinson924.png",
+    "label": 1,
+    "class": "parkinson",
+    "source": "Parkinson_Numeric_PNG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/circA-P19.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/circA-P14.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/circA-P34.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/circA-P10.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/circA-P22.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/circA-P7.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/circA-P1.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/circA-P26.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/circA-P3.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "circA-P_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea4-H3.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea2-H22.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea2-H11.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea4-H36.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea4-H34.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea4-H5.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea2-H37.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea3-H37.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea1-H14.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea3-H10.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea1-H18.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea3-H18.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea4-H10.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/mea4-H24.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea1-P23.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea4-P2.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea4-P18.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea4-P11.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea2-P14.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea1-P28.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea2-P10.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea2-P23.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/mea3-P6.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "mea_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp4-H33.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp3-H30.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp1-H33.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp3-H13.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp4-H7.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H3.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H36.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp3-H34.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp4-H9.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H11.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp4-H2.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H13.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp1-H19.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H23.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H28.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp3-H16.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp4-H23.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H1.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/healthy/sp2-H7.jpg",
+    "label": 0,
+    "class": "healthy",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp1-P23.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp2-P27.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp1-P10.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp3-P32.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp3-P11.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp2-P12.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp2-P19.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp1-P20.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp2-P8.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp2-P28.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp3-P7.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp1-P13.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp1-P7.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp4-P31.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  },
+  {
+    "path": "datasets/spiral_clean/parkinson/sp2-P17.jpg",
+    "label": 1,
+    "class": "parkinson",
+    "source": "sp_scan_JPG"
+  }
+]
