@@ -22,11 +22,11 @@ from sklearn.metrics import (
     recall_score,
     roc_auc_score,
 )
-from tensorflow import keras
-from tensorflow.keras import layers
-from tensorflow.keras.applications import EfficientNetB0
-from tensorflow.keras.applications.efficientnet import preprocess_input
-from tensorflow.keras.callbacks import EarlyStopping, ModelCheckpoint, ReduceLROnPlateau
+import keras
+from keras import layers
+from keras.applications import EfficientNetB0
+from keras.applications.efficientnet import preprocess_input
+from keras.callbacks import EarlyStopping, ModelCheckpoint, ReduceLROnPlateau
 
 ROOT = os.path.abspath(os.path.dirname(__file__))
 MODEL_DIR = os.path.join(ROOT, "models")
@@ -168,7 +168,7 @@ def unfreeze_top_blocks(model: keras.Model, num_blocks: int = 10) -> None:
             layer.trainable = True
         else:
             layer.trainable = False
-        
+
         # BatchNormalization layers must remain frozen in fine-tuning
         if isinstance(layer, layers.BatchNormalization):
             layer.trainable = False
@@ -222,7 +222,6 @@ def make_dataset(
         )
 
     return dataset.prefetch(autotune)
-
 
 
 def compile_model(model: keras.Model, learning_rate: float) -> None:
@@ -436,7 +435,7 @@ def main() -> None:
         best_val_accuracy >= PHASE2_SKIP_VAL_ACC
         and best_val_auc >= PHASE2_SKIP_VAL_AUC
     )
-    
+
     if skip_phase2:
         print(
             "\nPhase 2 skipped: validation targets met "
@@ -515,7 +514,7 @@ def main() -> None:
     print(f"  Parkinson: {total_parkinson}")
     print(f"  Total:     {total_healthy + total_parkinson}")
     print()
-    
+
     print("Source Counts (Cleaned Dataset):")
     source_counts = defaultdict(int)
     for r in (train_records + val_records + test_records):

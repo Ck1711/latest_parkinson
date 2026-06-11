@@ -30,6 +30,7 @@ class ImageInfo:
     class_name: str
     label: str
     source: str
+    patient_id: str  # New field for patient grouping
     sha256: str = ""
     phash: str = ""
 
@@ -72,6 +73,11 @@ def classify_source(filename: str) -> str:
         return "V02HE_JPG"
     return "other"
 
+# Extract patient ID from filename (numeric part after any prefix)
+def extract_patient_id(filename: str) -> str:
+    match = re.search(r"\d+", filename)
+    return match.group(0) if match else "unknown"
+
 
 def sha256_file(path: str) -> str:
     digest = hashlib.sha256()
@@ -104,6 +110,7 @@ def collect_images() -> list[ImageInfo]:
                     class_name=class_name,
                     label=class_name,
                     source=classify_source(filename),
+                    patient_id=extract_patient_id(filename),
                 )
             )
     return records
@@ -322,6 +329,27 @@ def main() -> None:
     print("Collecting images...")
     records = collect_images()
     print(f"Found {len(records)} images across {len({r.source for r in records})} sources.")
+    # Print sample of up to 50 records
+    print("\nSample of patient ID extraction (up to 50 files):")
+    for r in records[:50]:
+        print(f"{r.filename} -> source={r.source}, patient_id={r.patient_id}")
+
+    # Statistics
+    total_unique_ids = len({r.patient_id for r in records if r.patient_id != "unknown"})
+    missing_ids = sum(1 for r in records if r.patient_id == "unknown")
+    from collections import Counter
+    patient_counts = Counter(r.patient_id for r in records if r.patient_id != "unknown")
+    print("\nPatient ID statistics:")
+    print(f"Total unique patient IDs: {total_unique_ids}")
+    print(f"Number of files with missing patient IDs: {missing_ids}")
+    # Show distribution summary (top 5 most common)
+    for pid, cnt in patient_counts.most_common(5):
+        print(f"Patient ID {pid}: {cnt} images")
+    # Check overlap between classes
+    healthy_ids = {r.patient_id for r in records if r.class_name == "healthy" and r.patient_id != "unknown"}
+    park_ids = {r.patient_id for r in records if r.class_name == "parkinson" and r.patient_id != "unknown"}
+    common_ids = healthy_ids & park_ids
+    print(f"Number of patient IDs appearing in both classes: {len(common_ids)}")
 
     print("Computing SHA256 and perceptual hashes...")
     compute_hashes(records)
