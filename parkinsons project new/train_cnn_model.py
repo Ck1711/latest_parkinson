@@ -24,7 +24,7 @@ from sklearn.metrics import (
 )
 import keras
 from keras import layers
-from keras.applications import EfficientNetB0
+from models_factory import get_model
 from keras.applications.efficientnet import preprocess_input
 from keras.callbacks import EarlyStopping, ModelCheckpoint, ReduceLROnPlateau
 
@@ -34,7 +34,8 @@ MODEL_PATH = os.path.join(MODEL_DIR, "efficientnet_model.keras")
 CHECKPOINT_PATH = os.path.join(MODEL_DIR, "efficientnet_best_val_auc.weights.h5")
 
 RANDOM_STATE = 42
-IMAGE_SIZE = (224, 224)
+IMAGE_SIZE = (300, 300)  # Updated for EfficientNetB3
+MODEL_NAME = "efficientnetb3"
 
 PHASE1_EPOCHS = 30
 PHASE2_EPOCHS = 20
@@ -49,7 +50,8 @@ ORIGINAL_DATASET_SIZE = 3969
 PHASE2_SKIP_VAL_ACC = 0.88
 PHASE2_SKIP_VAL_AUC = 0.93
 
-BACKBONE_NAME = "efficientnetb0"
+# Backward‑compatibility placeholder; now mirrors MODEL_NAME
+BACKBONE_NAME = MODEL_NAME
 
 
 @dataclass(frozen=True)
@@ -122,21 +124,27 @@ def build_augmentation() -> keras.Sequential:
 
 
 def build_model() -> keras.Model:
+    """
+    Build a classifier model using the modular factory.
+    The architecture can be switched by changing MODEL_NAME above.
+    """
     inputs = keras.Input(shape=(*IMAGE_SIZE, 3))
-    backbone = EfficientNetB0(
-        include_top=False,
-        weights="imagenet",
-        name=BACKBONE_NAME,
+    # The factory returns a full Keras Model (backbone + GAP + dropout + head)
+    model = get_model(
+        MODEL_NAME,
+        input_shape=(*IMAGE_SIZE, 3),
+        dropout_rate=0.3,
     )
-    x = backbone(inputs)
-    x = layers.GlobalAveragePooling2D(name="gap")(x)
-    x = layers.Dropout(0.3, name="head_dropout")(x)
-    outputs = layers.Dense(1, activation="sigmoid", name="prediction")(x)
-    return keras.Model(inputs=inputs, outputs=outputs, name="efficientnet_b0_spiral")
+    # Preserve the historic model name for logging / checkpoint files
+    model._name = f"{MODEL_NAME}_spiral"
+    return model
 
 
 def get_backbone(model: keras.Model) -> keras.Model:
-    return model.get_layer(BACKBONE_NAME)
+    """Return the backbone part of a model built by get_model().
+    All factory‑generated models have the backbone as the first layer.
+    """
+    return model.layers[0]
 
 
 def freeze_backbone(model: keras.Model) -> None:
