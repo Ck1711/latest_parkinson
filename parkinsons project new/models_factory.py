@@ -1,6 +1,6 @@
 import tensorflow as tf
 from tensorflow import keras
-from keras.applications import EfficientNetB0, EfficientNetB2, EfficientNetB3
+from keras.applications import EfficientNetB0, EfficientNetB2, EfficientNetB3, EfficientNetB4
 from keras.applications import DenseNet121, ResNet50
 
 # ConvNeXtTiny is available from tf.keras.applications in recent TF versions

@@ -34,11 +34,11 @@ MODEL_PATH = os.path.join(MODEL_DIR, "efficientnet_model.keras")
 CHECKPOINT_PATH = os.path.join(MODEL_DIR, "efficientnet_best_val_auc.weights.h5")
 
 RANDOM_STATE = 42
-IMAGE_SIZE = (300, 300)  # Updated for EfficientNetB3
-MODEL_NAME = "efficientnetb3"
+IMAGE_SIZE = (380, 380)  # Updated for EfficientNetB4
+MODEL_NAME = "efficientnetb4"
 
-PHASE1_EPOCHS = 30
-PHASE2_EPOCHS = 20
+PHASE1_EPOCHS = 40
+PHASE2_EPOCHS = 30
 PHASE1_LR = 1e-4
 PHASE2_LR = 1e-6
 DEFAULT_BATCH_SIZE = 16
@@ -115,6 +115,7 @@ def build_augmentation() -> keras.Sequential:
     return keras.Sequential(
         [
             layers.RandomRotation(0.08),
+            layers.RandomFlip("horizontal"),
             layers.RandomZoom(0.10),
             layers.RandomTranslation(0.05, 0.05),
             layers.RandomContrast(0.10),
@@ -141,10 +142,32 @@ def build_model() -> keras.Model:
 
 
 def get_backbone(model: keras.Model) -> keras.Model:
-    """Return the backbone part of a model built by get_model().
-    All factory‑generated models have the backbone as the first layer.
+    """Return the backbone part of a model built by ``models_factory.get_model``.
+
+    The classifier created by ``get_model`` attaches a ``GlobalAveragePooling2D``
+    layer named ``"gap"`` directly after the backbone.  By locating this GAP
+    layer we can retrieve the tensor that represents the backbone output and
+    construct a new ``tf.keras.Model`` that maps the original inputs to that
+    tensor.  This works for all supported architectures (EfficientNet variants,
+    DenseNet121, ResNet50, ConvNeXtTiny) regardless of how many internal
+    sub‑layers they contain.
     """
-    return model.layers[0]
+    # Find the GAP layer that follows the backbone
+    try:
+        gap_layer = model.get_layer("gap")
+    except ValueError as e:
+        raise ValueError("Unable to locate the GAP layer 'gap' in the model; cannot extract backbone.") from e
+
+    # The backbone's output is the input tensor to the GAP layer
+    backbone_output = gap_layer.input
+
+    # Build a new Model that maps the original inputs to the backbone output
+    backbone_model = keras.Model(
+        inputs=model.input,
+        outputs=backbone_output,
+        name=model.name.replace("_classifier", "_backbone"),
+    )
+    return backbone_model
 
 
 def freeze_backbone(model: keras.Model) -> None:
